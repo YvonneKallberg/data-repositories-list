@@ -3,7 +3,7 @@
     "Title": "GWAS Catalog",
     "short_title": "GWAS Catalog",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["GWAS Summary Statistics"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -35,7 +35,7 @@
     "Title": "BioModels",
     "short_title": "BioModels",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Enzymes, Pathways, Interactions"],
     "study_area": ["N/A"],
@@ -67,8 +67,8 @@
     "Title": "GISAID",
     "short_title": "GISAID",
     "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository", "Discipline‑specific repository"],
-    "rdm_data_type": ["Assemblies"],
+    "repository_type": ["Controlled access repository", "Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Clinical", "Phenotypic"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics"],
@@ -84,7 +84,7 @@
     "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
-    "rdlc_phase": ["Share", "Reuse"],
+    "rdlc_phase": ["N/A"],
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "gisaid",
@@ -132,7 +132,7 @@
     "short_title": "GENEVESTIGATOR",
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
-    "rdm_data_type": ["Expression Matrices", "Microarray Data", "Single-cell RNA-seq"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Transcriptomics", "Single-cell Transcriptomics"],
@@ -164,7 +164,7 @@
     "short_title": "Alpha Fold",
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
-    "rdm_data_type": ["Atomic Coordinates"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes", "Molecular and Cellular Structures"],
     "study_area": ["Structural Biology"],
     "analysis_type": ["Structural Biology"],
@@ -195,7 +195,7 @@
     "Title": "PRoteomics IDEntifications Archive database",
     "short_title": "PRIDE",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Mass Spectra", "Protein Identifications", "Peptide Identifications"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["Proteomics"],
@@ -227,8 +227,8 @@
     "Title": "DECIPHER",
     "short_title": "DECIPHER",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Genetic Variants"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Clinical", "Phenotypic"],
     "study_area": ["Genomics"],
     "analysis_type": ["Clinical Genomics"],
@@ -259,8 +259,8 @@
     "Title": "Genomic Data Commons",
     "short_title": "Genomic Data Commons",
     "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository", "Discipline‑specific repository"],
-    "rdm_data_type": ["Raw Reads", "Genetic Variants", "Expression Matrices", "Controlled Access Data"],
+    "repository_type": ["Controlled access repository", "Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes", "Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Clinical Genomics", "Precision Medicine"],
@@ -292,7 +292,7 @@
     "short_title": "National Genomics Platform",
     "info_type": ["Data repository"],
     "repository_type": ["Controlled access repository"],
-    "rdm_data_type": ["Raw Reads", "Genetic Variants", "Controlled Access Data"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
     "analysis_type": ["Clinical Genomics", "Precision Medicine"],
@@ -356,7 +356,7 @@
     "short_title": "HPA",
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
-    "rdm_data_type": ["Bioimages", "Expression Matrices"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes", "Imaging"],
     "study_area": ["Proteomics", "Cellular and Molecular Imaging"],
     "analysis_type": ["Proteomics", "Transcriptomics", "BioImaging", "Tissue Imaging"],
@@ -387,7 +387,7 @@
     "Title": "BioImage Model Zoo",
     "short_title": "BioImage Model Zoo",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Imaging"],
     "study_area": ["Cellular and Molecular Imaging"],
@@ -420,7 +420,7 @@
     "short_title": "AMR Portal",
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
-    "rdm_data_type": ["Genotypes"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Phenotypic"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics"],
@@ -428,8 +428,8 @@
     "long_description": "The AMR Portal is a collaboration between EMBL-EBI research and service teams and Imperial College London that provides a user-friendly way to access and explore antimicrobial resistance (AMR) phenotype and genotype data. It links experimental antibiogram records (e.g. MIC values and resistance phenotypes) with in silico resistance gene annotations for bacterial genomes, covering over 170,000 samples. Records can be filtered by antibiotic, resistance phenotype, species, testing method and other attributes, and the same data can be queried programmatically. The initial data come from the MRC-funded CABBAGE project (Comprehensive Assessment of Bacterial-Based AMR prediction from Genotypes). First released in 2025.",
     "short_description": "Links bacterial genomes with antimicrobial resistance phenotype and genotype data.",
     "search_tags": ["AMR", "antimicrobial resistance", "EMBL-EBI", "MRC", "CABBAGE", "microbial", "antibiogram", "phenotype", "genotype annotations", "annotations", "Genes and genomes", "Phenotypic"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/EMBL_EBI-logo.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/embl_ebi-logo.png",
+    "images_w_background": "/images_w_background/EMBL_EBI-logo.png",
+    "images_no_background": "/images_no_background/embl_ebi-logo.png",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/amr",
     "provider": "EMBL-EBI in collaboration with Imperial College London",
@@ -452,7 +452,7 @@
     "short_title": "Ensembl Genomes",
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
-    "rdm_data_type": ["Assemblies", "Genetic Variants"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Evolution and Phylogeny", "Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics"],
@@ -460,8 +460,8 @@
     "long_description": "Ensembl Genomes provides genome-scale data for non-vertebrate species through the same interfaces as Ensembl, enabling comparative analysis, data mining and visualisation. It is organised into five portals: Ensembl Bacteria, Protists, Fungi, Plants and Metazoa (invertebrates). Data include genome assemblies, gene annotation, sequence variation and comparative genomics (alignments and gene trees), accessible via a genome browser, BioMart, FTP and programmatic interfaces. Ensembl Genomes is part of the Ensembl project, which covers vertebrates separately. Note: Ensembl Genomes release 63 (2026) was the final release on the current platform; new data are published on the new Ensembl platform (beta.ensembl.org), with the current sites kept as archives.",
     "short_description": "Genome browser and annotation for bacteria, protists, fungi, plants and invertebrates.",
     "search_tags": ["ELIXIR Core Data Resource", "Ensembl", "Ensembl Genomes", "invertebrate genome", "genomics", "sequence variation", "evolution", "genome browser", "plant", "microbes", "protists", "metazoa", "fungi", "bacteria", "Evolution and phylogeny", "Genes and genomes"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/ensembl.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/ensembl.png",
+    "images_w_background": "/images_w_background/ensembl.png",
+    "images_no_background": "/images_no_background/ensembl.png",
     "image_border": true,
     "url": "http://ensemblgenomes.org/",
     "provider": "EMBL-EBI",
@@ -492,7 +492,7 @@
     "long_description": "ChEBI (Chemical Entities of Biological Interest) is an open-access, manually curated database and ontology of molecular entities focused on small chemical compounds, either naturally occurring or synthetic compounds used to intervene in the processes of living organisms. Genome-encoded macromolecules such as nucleic acids and proteins are generally excluded. Its more than 195,000 entries can be searched by name, formula, InChI or SMILES, and include literature citations, cross-references and species data. ChEBI follows IUPAC and NC-IUBMB nomenclature and classifies entities by chemical class and role. Data can be downloaded as SDF, OBO, OWL, flat file and SQL dumps. ChEBI is an ELIXIR Core Data Resource and a Global Core Biodata Resource.",
     "short_description": "Curated database and ontology of small molecules of biological interest.",
     "search_tags": ["ELIXIR Core Data Resource", "chemical entities of biological interest", "ChEBI", "small chemical compounds", "molecular entities", "isotope", "Chemical biology", "Molecular and cellular structures", "ontology"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/chembi.png",
+    "images_w_background": "/images_w_background/chembi.png",
     "images_no_background": "N/A",
     "image_border": false,
     "url": "https://www.ebi.ac.uk/chebi/",
@@ -524,8 +524,8 @@
     "long_description": "A knowledge resource aiming to describe all cell lines used in biomedical research. Users can browse the cell lines by group.",
     "short_description": "Knowledge resource describing cell lines used in biomedical research.",
     "search_tags": ["ELIXIR Core Data Resource", "cellosaurus", "cell lines", "biomedical research", "Molecular and cellular structures"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/cellosaurus.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/cellosaurus.png",
+    "images_w_background": "/images_w_background/cellosaurus.png",
+    "images_no_background": "/images_no_background/cellosaurus.png",
     "image_border": true,
     "url": "https://www.cellosaurus.org/",
     "provider": "N/A",
@@ -556,8 +556,8 @@
     "long_description": "Contains information related to avian influenza, including a distribution map of confirmed human cases, as well as guidelines for surveillance.",
     "short_description": "Avian influenza information, confirmed human cases and surveillance guidelines.",
     "search_tags": ["infectious", "disease", "influenza", "avian influenza", "zoonotic", "zoonoses", "surveillance", "European", "reports", "ECDC", "Clinical", "Phenotypic", "Epidemiology"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/ecdc.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/ecdc.png",
+    "images_w_background": "/images_w_background/ecdc.png",
+    "images_no_background": "/images_no_background/ecdc.png",
     "image_border": true,
     "url": "https://www.ecdc.europa.eu/en/avian-influenza-humans/surveillance-and-disease-data",
     "provider": "N/A",
@@ -579,8 +579,8 @@
     "Title": "ClinVar",
     "short_title": "ClinVar",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Genetic Variants"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
     "analysis_type": ["Clinical Genomics"],
@@ -588,8 +588,8 @@
     "long_description": "The primary site for the deposition and retrieval of variant data and annotations from individual submitters. It helps with explorations of how genomic variation is related to human health.",
     "short_description": "Repository for variant data and annotations related to human health.",
     "search_tags": ["resource", "disease", "human variations", "variants", "clinical genetics", "annotation", "reference sequences", "somatic variants", "ClinVar", "ClinGen", "Genes and genomes", "Clinical"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/clinvar.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/clinvar.png",
+    "images_w_background": "/images_w_background/clinvar.png",
+    "images_no_background": "/images_no_background/clinvar.png",
     "image_border": false,
     "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
     "provider": "N/A",
@@ -611,8 +611,8 @@
     "Title": "Gene Expression Omnibus",
     "short_title": "GEO",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Microarray Data", "Single-cell RNA-seq"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Transcriptomics", "Single-cell Transcriptomics"],
@@ -620,8 +620,8 @@
     "long_description": "An international public repository that archives and freely distributes microarray, next-generation sequencing, and other high-throughput functional genomics data submitted by the research community.",
     "short_description": "Public repository for microarray, sequencing and functional genomics data.",
     "search_tags": ["Gene Expression Omnibus", "GEO", "genomics", "gene expression", "array", "sequence", "microarray", "functional genomics", "RNA-seq", "RNA", "Single cell RNA-seq", "miRNA", "transcripts", "biochemistry", "Genes and genomes"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/geo.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/geo.png",
+    "images_w_background": "/images_w_background/geo.png",
+    "images_no_background": "/images_no_background/geo.png",
     "image_border": true,
     "url": "https://www.ncbi.nlm.nih.gov/geo/",
     "provider": "N/A",
@@ -652,8 +652,8 @@
     "long_description": "An open-access resource that integrates transcriptomic and proteomic data from diverse clinical cohorts, adipose cell types, and adipocyte studies to enable new discoveries in adipose biology.",
     "short_description": "Open-access resource integrating adipose transcriptomic and proteomic data.",
     "search_tags": ["adiposetissue", "proteins", "transcriptome", "single-cell", "genetics", "ATportal", "Proteins and proteomes", "Genes and genomes", "Clinical"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/ATportal.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/atportal.png",
+    "images_w_background": "/images_w_background/ATportal.png",
+    "images_no_background": "/images_no_background/atportal.png",
     "image_border": false,
     "url": "https://adiposetissue.org",
     "provider": "N/A",
@@ -677,15 +677,15 @@
     "info_type": ["Data repository"],
     "repository_type": ["Institutional repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["N/A"],
+    "data_type": ["General"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["General"],
     "long_description": "The SciLifeLab Data Repository, powered by Figshare and supported by SciLifeLab and the Knut and Alice Wallenberg foundation through the Data-Driven Life Science (DDLS) program, is a repository for publishing any kind of research-related data, e.g. documents, figures, or presentations. Figshare is an open data repository used by researchers in numerous disciplines. Through an agreement with Figshare, SciLifeLab offers researchers and units the opportunity to upload and publish their research data through a dedicated portal.",
     "short_description": "Repository for publishing research data, posters, presentations and more.",
     "search_tags": ["Data submission", "Data repository", "NBIS", "SciLifeLab", "Data Centre", "Tool", "Figshare", "SciLifeLab Data Repository", "Data Repository", "repository", "share", "institutional repository"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/figshare.jpg",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/figshare.png",
+    "images_w_background": "/images_w_background/figshare.jpg",
+    "images_no_background": "/images_no_background/figshare.png",
     "image_border": false,
     "url": "https://scilifelab.figshare.com/",
     "provider": "SciLifeLab",
@@ -709,15 +709,15 @@
     "info_type": ["Data repository"],
     "repository_type": ["General-purpose repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["N/A"],
+    "data_type": ["General"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
     "long_description": "Figshare is an open data, general-purpose, repository used by researchers in numerous disciplines. It can be used for sharing basically any kind of data, but also for just describing data stored elsewhere.",
     "short_description": "Open, general-purpose repository for sharing research data.",
     "search_tags": ["Figshare", "general-purpose", "repository"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/figshare.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/figshare.png",
+    "images_w_background": "/images_w_background/figshare.png",
+    "images_no_background": "/images_no_background/figshare.png",
     "image_border": false,
     "url": "https://figshare.com/",
     "provider": "Figshare",
@@ -748,8 +748,8 @@
     "long_description": "The AIDA (Analytical Imaging Diagnostics Arena) Data Hub provides Data Sharing, Policy Support, and Services for researchers in Swedish medical imaging AI, and facilitates sharing of FAIR medical imaging research data for Open Science.",
     "short_description": "Data sharing, policy support and services for Swedish medical imaging AI.",
     "search_tags": ["NBIS", "AIDA Data Hub", "Compute resources", "Helpdesk", "Medical imaging", "AI", "Artificial intelligence", "Clinical innovation", "Data Sharing", "Policy support", "Application expertise", "Pathology", "Radiology", "Datasets", "share", "AIDA Data Sharing Policy", "human data"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/aida.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/aida.png",
+    "images_w_background": "/images_w_background/aida.png",
+    "images_no_background": "/images_no_background/aida.png",
     "image_border": true,
     "url": "https://datahub.aida.scilifelab.se/",
     "provider": "AIDA",
@@ -773,14 +773,14 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Assemblies"],
+    "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics"],
     "disease_type": ["N/A"],
     "long_description": "The Swedish Reference Genome Portal is a free national data service for aggregating, discovering, and visualising non-human eukaryotic genome assemblies and genome annotations (co-)produced by researchers affiliated with a Swedish institution.",
     "short_description": "Discover and visualise non-human eukaryotic genome assemblies and annotations.",
     "search_tags": ["Swedish Reference Genome Portal", "Genome", "Genome assembly", "Genome annotation", "Genomic annotation", "Data track", "Genome browser", "JBrowse", "Data visualisation", "Data sharing", "Tool", "SciLifeLab", "Data Centre", "The Swedish Reference Genome Portal", "reuse", "data catalogue", "repository"],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/genome-portal.png",
+    "images_w_background": "/images_w_background/genome-portal.png",
     "images_no_background": "N/A",
     "image_border": false,
     "url": "https://genomes.scilifelab.se",
@@ -807,39 +807,14 @@
       "Data source"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-      "Assemblies",
-      "Single-cell RNA-seq",
-      "Expression Matrices",
-      "Count Tables",
-      "Genetic Variants",
-      "Genotypes",
-      "Bioimages",
-      "Microarray Data",
-      "Protein Identifications",
-      "Peptide Identifications",
-      "Metabolite Profiles",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Sample descriptions"
+      "N/A"
     ],
     "data_type": [
-      "Assemblies",
-      "Single-cell RNA-seq",
-      "Expression Matrices",
-      "Count Tables",
-      "Genetic Variants",
-      "Genotypes",
-      "Bioimages",
-      "Microarray Data",
-      "Protein Identifications",
-      "Peptide Identifications",
-      "Metabolite Profiles",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Sample descriptions"
+      "Genes and Genomes",
+      "Molecular and cellular structures"
     ],
     "study_area": [
       "Genomics",
@@ -870,7 +845,7 @@
       "functional genomics",
       "disease vectors",
       "infectious diseases",
-      "host–pathogen interactions",
+      "host-pathogen interactions",
       "genome assemblies",
       "genome annotation",
       "gene expression",
@@ -888,8 +863,8 @@
       "CryptoDB",
       "GiardiaDB"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/veupathdb.jpg",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/veupathdb.png",
+    "images_w_background": "/images_w_background/veupathdb.jpg",
+    "images_no_background": "/images_no_background/veupathdb.png",
     "image_border": true,
     "url": "https://veupathdb.org/veupathdb/app",
     "provider": "International consortium, led by University of Pennsylvania, USA",
@@ -942,13 +917,14 @@
       "Data source"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-      "Atomic Coordinates"
+      "N/A"
     ],
     "data_type": [
-      "Atomic Coordinates"
+      "Proteins and proteomes",
+      "Molecular and cellular structures"
     ],
     "study_area": [
       "Structural Biology"
@@ -984,8 +960,8 @@
       "computed structure models",
       "SIB"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/swiss-model.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/swiss-model.png",
+    "images_w_background": "/images_w_background/swiss-model.png",
+    "images_no_background": "/images_no_background/swiss-model.png",
     "image_border": true,
     "url": "https://swissmodel.expasy.org/",
     "provider": "SIB Swiss Institute of Bioinformatics and Biozentrum, University of Basel, Switzerland",
@@ -1030,15 +1006,14 @@
       "Data source"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-      "Assemblies",
-      "Genetic Variants"
+      "N/A"
     ],
     "data_type": [
-      "Assemblies",
-      "Genetic Variants"
+      "Evolution and phylogeny",
+      "Genes and Genomes"
     ],
     "study_area": [
       "Genomics"
@@ -1076,8 +1051,8 @@
       "Ensembl Genomes",
       "EMBL-EBI"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/ensembl.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/ensembl.png",
+    "images_w_background": "/images_w_background/ensembl.png",
+    "images_no_background": "/images_no_background/ensembl.png",
     "image_border": true,
     "url": "https://www.ensembl.org",
     "provider": "EMBL-EBI, UK",
@@ -1132,17 +1107,16 @@
       "Data repository"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
       "Atomic Coordinates",
-      "Structure Factors",
-      "Density Maps"
+      "Structure Factors"
     ],
     "data_type": [
-      "Atomic Coordinates",
-      "Structure Factors",
-      "Density Maps"
+      "Proteins and proteomes",
+      "Molecular and cellular structures",
+      "Chemical biology"
     ],
     "study_area": [
       "Structural Biology"
@@ -1166,8 +1140,8 @@
       "proteins",
       "nucleic acids"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/PDBe.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/pdbe.png",
+    "images_w_background": "/images_w_background/PDBe.png",
+    "images_no_background": "/images_no_background/pdbe.png",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/pdbe",
     "provider": "EMBL-EBI, UK (member of wwPDB)",
@@ -1179,11 +1153,10 @@
     ],
     "submission_guidelines": "https://www.wwpdb.org/deposition/tutorial",
     "rdlc_phase": [
-      "Share",
-      "Reuse"
+      "N/A"
     ],
     "topic": [
-      "Sharing human data"
+      "N/A"
     ],
     "used_by_service": [
       "RDM guidelines",
@@ -1215,25 +1188,21 @@
       "Data repository"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-    "Density Maps",
-    "3D Volume Maps",
-    "Structure Factors",
-    "Experimental Metadata",
-    "Study descriptions",
-    "Supplemental data",
-    "Sample descriptions"
+      "Density Maps",
+      "3D Volume Maps",
+      "Structure Factors",
+      "Experimental Metadata",
+      "Study descriptions",
+      "Supplemental data",
+      "Sample descriptions"
     ],
     "data_type": [
-    "Density Maps",
-    "3D Volume Maps",
-    "Structure Factors",
-    "Experimental Metadata",
-    "Study descriptions",
-    "Supplemental data",
-    "Sample descriptions"
+      "Genes and Genomes",
+      "Phenotypic",
+      "Clinical"
     ],
     "study_area": [
       "Structural Biology"
@@ -1261,7 +1230,7 @@
       "wwPDB",
       "OneDep"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/EMDB.png",
+    "images_w_background": "/images_w_background/EMDB.png",
     "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/emdb",
@@ -1274,8 +1243,7 @@
     ],
     "submission_guidelines": "https://www.ebi.ac.uk/emdb/pages/documentation/deposition/general",
     "rdlc_phase": [
-      "Share",
-      "Reuse"
+      "N/A"
     ],
     "topic": [
       "N/A"
@@ -1310,13 +1278,16 @@
       "Data source"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
       "N/A"
     ],
     "data_type": [
-      "N/A"
+      "Proteins and proteomes",
+      "Genes and Genomes",
+      "Clinical",
+      "Enzymes, pathways, interactions"
     ],
     "study_area": [
       "Genomics",
@@ -1350,8 +1321,8 @@
       "BioPAX",
       "SBML"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/Reactome.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/reactome.png",
+    "images_w_background": "/images_w_background/Reactome.png",
+    "images_no_background": "/images_no_background/reactome.png",
     "image_border": true,
     "url": "https://reactome.org/",
     "provider": "Ontario Institute for Cancer Research, Canada (with EMBL-EBI, NYU Langone Health and OHSU)",
@@ -1398,27 +1369,13 @@
       "Data repository"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-      "Mass Spectra",
-      "Protein Identifications",
-      "Peptide Identifications",
-      "Metabolite Profiles",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Sample descriptions",
-      "Supplemental data"
+      "N/A"
     ],
     "data_type": [
-      "Mass Spectra",
-      "Protein Identifications",
-      "Peptide Identifications",
-      "Metabolite Profiles",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Sample descriptions",
-      "Supplemental data"
+      "Proteins and proteomes"
     ],
     "study_area": [
       "Proteomics",
@@ -1450,8 +1407,8 @@
       "GNPS",
       "UCSD"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/MassIVE.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/massive.png",
+    "images_w_background": "/images_w_background/MassIVE.png",
+    "images_no_background": "/images_no_background/massive.png",
     "image_border": true,
     "url": "https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp",
     "provider": "Center for Computational Mass Spectrometry, University of California San Diego, USA",
@@ -1474,7 +1431,8 @@
     ],
     "used_by_service": [
       "data.scilifelab.se",
-      "Pathogens Portal"
+      "Pathogens Portal",
+
     ],
     "id": "massive",
     "cohort_classification": [
@@ -1506,12 +1464,12 @@
       "Controlled access repository"
     ],
     "rdm_data_type": [
-      "Controlled Access Data",
-      "Study descriptions"
+      "N/A"
     ],
     "data_type": [
-      "Controlled Access Data",
-      "Study descriptions"
+      "Clinical",
+      "Epidemiology",
+      "Phenotypic"
     ],
     "study_area": [
       "N/A"
@@ -1543,8 +1501,8 @@
       "CESSDA",
       "general"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/SND.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/snd.png",
+    "images_w_background": "/images_w_background/SND.png",
+    "images_no_background": "/images_no_background/snd.png",
     "image_border": true,
     "url": "https://snd.se/en",
     "provider": "Swedish National Data Service (SND), University of Gothenburg, Sweden",
@@ -1598,7 +1556,8 @@
       "N/A"
     ],
     "data_type": [
-      "N/A"
+      "Clinical",
+      "Epidemiology"
     ],
     "study_area": [
       "N/A"
@@ -1625,8 +1584,8 @@
       "Cause of Death Register",
       "official statistics"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/socialstyrelsen.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/socialstyrelsen.png",
+    "images_w_background": "/images_w_background/socialstyrelsen.png",
+    "images_no_background": "/images_no_background/socialstyrelsen.png",
     "image_border": true,
     "url": "https://www.socialstyrelsen.se/en/statistics-and-data/statistics/statistical-databases",
     "provider": "National Board of Health and Welfare (Socialstyrelsen), Sweden",
@@ -1672,23 +1631,14 @@
       "Data source"
     ],
     "repository_type": [
-      "Discipline‑specific repository"
+      "Discipline-specific repository"
     ],
     "rdm_data_type": [
-      "Count Tables",
-      "Bioimages",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Supplemental data",
-      "Sample descriptions"
+      "N/A"
     ],
     "data_type": [
-      "Count Tables",
-      "Bioimages",
-      "Experimental Metadata",
-      "Study descriptions",
-      "Supplemental data",
-      "Sample descriptions"
+      "Evolution and phylogeny",
+      "Genes and Genomes"
     ],
     "study_area": [
       "Genomics"
@@ -1718,8 +1668,8 @@
       "species observations",
       "Darwin Core"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/sbdi.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/sbdi.png",
+    "images_w_background": "/images_w_background/sbdi.png",
+    "images_no_background": "/images_no_background/sbdi.png",
     "image_border": true,
     "url": "https://biodiversitydata.se/",
     "provider": "Swedish Museum of Natural History (host of the SBDI consortium), Sweden",
@@ -1781,12 +1731,10 @@
       "Controlled access repository"
     ],
     "rdm_data_type": [
-      "Supplemental data",
-      "Controlled Access Data"
+      "N/A"
     ],
     "data_type": [
-      "Supplemental data",
-      "Controlled Access Data"
+      "General"
     ],
     "study_area": [
       "N/A"
@@ -1863,12 +1811,10 @@
       "Controlled access repository"
     ],
     "rdm_data_type": [
-      "Controlled Access Data",
-      "Study descriptions"
+      "N/A"
     ],
     "data_type": [
-      "Controlled Access Data",
-      "Study descriptions"
+      "General"
     ],
     "study_area": [
       "N/A"
@@ -1895,8 +1841,8 @@
       "data access requests",
       "DataCite DOI"
     ],
-    "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/SND.png",
-    "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/snd.png",
+    "images_w_background": "/images_w_background/SND.png",
+    "images_no_background": "/images_no_background/snd.png",
     "image_border": true,
     "url": "https://doris.snd.se",
     "provider": "Swedish National Data Service (SND), University of Gothenburg, Sweden",
@@ -1939,7 +1885,7 @@
     "Title": "Infectious Disease Data Observatory",
     "short_title": "IDDO",
     "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Participant Data"],
     "study_area": ["N/A"],
@@ -1975,7 +1921,7 @@
     "submission_guidelines": "https://www.iddo.org/data-sharing/contributing-data",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["Sharing human data"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
+    "used_by_service":["data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -1988,9 +1934,9 @@
     "Title": "Resistance Bank",
     "short_title": "Resistance Bank",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Genetic Variants", "Genotypes", "Study descriptions"],
-    "data_type": ["Genetic Variants", "Genotypes", "Density Maps", "Study descriptions"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
+    "data_type": ["Epidemiology","Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics"],
     "disease_type": ["Infectious Diseases"],
@@ -2020,7 +1966,7 @@
     "submission_guidelines": "url to submission guidelines",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["N/A"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
+    "used_by_service":["data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2033,8 +1979,8 @@
     "Title": "Gemma",
     "short_title": "Gemma",
     "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Single-cell RNA-seq", "Genetic Variants", "Genotypes"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Metagenomics"],
@@ -2065,7 +2011,7 @@
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Reuse"],
     "topic": ["N/A"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
+    "used_by_service":["data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2078,9 +2024,9 @@
     "Title": "Cancer Cell Line Encyclopedia",
     "short_title": "CCLE",
     "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Genes and Genomes"],
-    "data_type": ["Genetic Variants", "Genotypes", "Mass Spectra"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
+    "data_type": ["Genes and Genomes","Proteins and proteomes"],
     "study_area": ["Genomics", "Metabolomics and Exposomics", "Proteomics"],
     "analysis_type": ["Genomics", "Proteomics", "Epigenomics","Mass Spectrometry","Metabolomics"],
     "disease_type": ["Cancer"],
@@ -2110,7 +2056,7 @@
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Reuse"],
     "topic": ["N/A"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
+    "used_by_service":["data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2123,9 +2069,9 @@
     "Title": "cBioPortal",
     "short_title": "cBioPortal",
     "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Expression Matrices", "Genetic Variants", "Sample descriptions"],
-    "data_type": ["Genes and Genomes"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
+    "data_type": ["Clinical","Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Transcriptomics", "Clinical Genomics","Multiomics", "Precision Medicine"],
     "disease_type": ["Cancer"],
@@ -2149,7 +2095,7 @@
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Reuse"],
     "topic": ["Sharing human data"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal"],
+    "used_by_service":["data.scilifelab.se", "Precision Medicine Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2162,9 +2108,9 @@
     "Title": "IntAct Molecular Interaction Database",
     "short_title": "IntAct",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Experimental Metadata", "Study descriptions"],
-    "data_type": ["Enzymes, Pathways, Interactions"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
+    "data_type": ["Molecular and cellular structures","Enzymes, pathways, interactions"],
     "study_area": ["Proteomics", "Structural Biology"],
     "analysis_type": ["Proteomics", "Mass Spectrometry"],
     "disease_type": ["N/A"],
@@ -2188,7 +2134,7 @@
     "submission_guidelines": "https://www.ebi.ac.uk/intact/documentation/data_submissions",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["Sharing human data"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se"],
+    "used_by_service":["data.scilifelab.se"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2201,8 +2147,8 @@
     "Title": "Sequence Read Archive",
     "short_title": "SRA",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Raw Reads", "Controlled Access Data", "Experimental Metadata", "Study descriptions", "Sample descriptions"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Metagenomics", "Transcriptomics", "Epigenomics", "Single-cell Transcriptomics"],
@@ -2230,7 +2176,7 @@
     "submission_guidelines": "https://www.ncbi.nlm.nih.gov/sra/docs/submit/",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["Sharing human data"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
+    "used_by_service": ["data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2243,8 +2189,8 @@
     "Title": "Proteomic Data Commons",
     "short_title": "Proteomic Data Commons",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
-    "rdm_data_type": ["Expression Matrices", "Protein Identifications", "Mass Spectra", "Experimental Metadata", "Peptide Identifications", "Study descriptions", "Sample descriptions"],
+    "repository_type": ["Discipline-specific repository"],
+    "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["Proteomics"],
     "analysis_type": ["Mass Spectrometry", "Proteomics", "Precision Medicine"],
@@ -2276,7 +2222,7 @@
     "submission_guidelines": "https://pdc-docs.cancer.gov/pdc-docs/data-submission#submission-process",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["Sharing human data"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal"],
+    "used_by_service":["data.scilifelab.se", "Precision Medicine Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
@@ -2289,7 +2235,7 @@
     "Title": "European Variation Archive",
     "short_title": "EVA",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Genetic Variants", "Genotypes", "Experimental Metadata", "Study descriptions", "Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2359,7 +2305,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["General-purpose repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["N/A"],
+    "data_type": ["General"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
@@ -2391,9 +2337,9 @@
     "Title": "MetaboLights",
     "short_title": "MetaboLights",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Mass Spectra", "NMR Spectra", "Metabolite Profiles"],
-    "data_type": ["Mass Spectra", "NMR Spectra", "Metabolite Profiles"],
+    "data_type": ["Chemical biology","Molecular and cellular structures"],
     "study_area": ["Metabolomics and Exposomics"],
     "analysis_type": ["Metabolomics", "Lipidomics"],
     "disease_type": ["N/A"],
@@ -2432,7 +2378,7 @@
     "Title": "LIPID Metabolites And Pathways Strategy",
     "short_title": "LIPID MAPS",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Chemical Biology","Molecular and Cellular Structures"],
     "study_area": ["N/A"],
@@ -2523,7 +2469,7 @@
     "Title": "ArrayExpress",
     "short_title": "ArrayExpress",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Expression Matrices", "Count Tables", "Raw Reads", "Single-cell RNA-seq", "Microarray Data"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2581,7 +2527,7 @@
     "Title": "Electron Microscopy Public Image Archive",
     "short_title": "EMPIAR",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Raw Images", "Bioimages"],
     "data_type": ["Imaging"],
     "study_area": ["Structural Biology", "Cellular and Molecular Imaging"],
@@ -3044,7 +2990,7 @@
     "Title": "BioSamples",
     "short_title": "BioSamples",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics", "Spatial Omics"],
@@ -3197,7 +3143,7 @@
     "Title": "Protein Data Bank",
     "short_title": "Protein Data Bank",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["N/A"],
@@ -3241,7 +3187,7 @@
     "Title": "Cancer Imaging Archive",
     "short_title": "Cancer Imaging Archive",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["N/A"],
     "data_type": ["Imaging", "Clinical", "Genes and Genomes"],
     "study_area": ["N/A"],
@@ -3293,7 +3239,7 @@
     "Title": "BioImage Archive",
     "short_title": "BioImage Archive",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["Bioimages"],
     "data_type": ["Imaging"],
     "study_area": ["Cellular and Molecular Imaging"],
@@ -3342,7 +3288,7 @@
     "Title": "PeptideAtlas",
     "short_title": "PeptideAtlas",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "repository_type": ["Discipline-specific repository"],
     "rdm_data_type": ["SRM/MRM Mass Spectra", "Protein Identifications"],
     "data_type": ["N/A"],
     "study_area": ["Proteomics"],
@@ -3379,7 +3325,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["General-purpose repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["N/A"],
+    "data_type": ["General"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
